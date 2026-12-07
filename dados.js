@@ -5,6 +5,15 @@ window.PERFIS = {
     nome: "Achadinhos da Beli",
     frase: "Toque na capa do post que você viu ✨",
     posts: [
+      { id: "ano-novo-shein", loja: "Shein", titulo: "looks de ano novo da Shein", capa: "scapa.jpg", itens: [
+        ["Blusa de pérolas (cropped)","2G93G8E","https://onelink.shein.com/63/6ahmpmjz09rd?ismg_ol=LF31hpjFP5c_01_KOC-C","s1a.jpg"],
+        ["Saia drapeada","NCSTF3C","https://onelink.shein.com/63/6ahmr7rujvjg?ismg_ol=1vYVcbAhvNp_01_KOC-C","s1b.jpg"],
+        ["Vestido bordado nude","866QL35","https://onelink.shein.com/63/6ahmu2dgeq6c?ismg_ol=0KudLZkuPjO_01_KOC-C","s2.jpg"],
+        ["Vestido de paetê dourado","65U3956","https://onelink.shein.com/63/6ahmk58vgy8k?ismg_ol=1pJ5FbfmtZe_01_KOC-C","s3.jpg"],
+        ["Vestido de renda branco","8987Y78","https://onelink.shein.com/63/6ahmy6cruuds?ismg_ol=GcquFL3fF8t_01_KOC-C","s4.jpg"],
+        ["Vestido drapeado branco","A7RCMY4","https://onelink.shein.com/63/6ahn01fumf4q?ismg_ol=J2YoiXdALtF_01_KOC-C","s5.jpg"],
+        ["Vestido longo com recorte","SW2E2J2","https://onelink.shein.com/63/6ahn1gqmm4xb?ismg_ol=EjLrLnTUwmg_01_KOC-C","s6.jpg"]
+      ]},
       { id: "cozinha", titulo: "cozinha uma graça", capa: "capa.jpg", itens: [
         ["Bowls de cerâmica de frutas","BWQ-WUH-HVN","https://s.shopee.com.br/7pvO2U0Ls9","p1.jpg"],
         ["Petisqueira de patinho","BXP-JDS-MNP","https://s.shopee.com.br/1153tNMMaX","p2.jpg"],

@@ -8,7 +8,7 @@
     (filhos || []).forEach(function(f){ e.append(f); });
     return e;
   }
-  function item(i){
+  function item(i, loja){
     var cod = el("button", {className:"cod", type:"button", textContent:"copiar " + i[1]});
     cod.onclick = function(){
       var falhou = function(){ cod.textContent = i[1]; };
@@ -21,7 +21,7 @@
       el("img", {src: base + "img/" + i[3], alt: i[0], loading:"lazy"}),
       el("div", {className:"info"}, [
         el("b", {textContent: i[0]}), cod,
-        el("a", {className:"comprar", href: i[2], rel:"sponsored noopener", textContent:"Ver na Shopee"})
+        el("a", {className:"comprar", href: i[2], target:"_blank", rel:"sponsored noopener", textContent:"Ver na " + (loja || "Shopee")})
       ])
     ]);
   }
@@ -42,7 +42,7 @@
       if (!q) return lista.replaceChildren.apply(lista, p.posts.map(capa));
       var achou = [];
       p.posts.forEach(function(post){ post.itens.forEach(function(i){
-        if (limpa(i[0] + " " + i[1]).indexOf(q) > -1) achou.push(item(i));
+        if (limpa(i[0] + " " + i[1]).indexOf(q) > -1) achou.push(item(i, post.loja));
       }); });
       lista.replaceChildren.apply(lista, achou.length ? achou : [el("p", {textContent:"Nada encontrado."})]);
     }
@@ -56,7 +56,7 @@
     else app.replaceChildren(
       el("a", {className:"voltar", href:"#inicio", textContent:"← todas as capas"}),
       el("h2", {textContent: post.titulo}),
-      el("div", {className:"grade"}, post.itens.map(item)), aviso());
+      el("div", {className:"grade"}, post.itens.map(function(i){ return item(i, post.loja); })), aviso());
     window.scrollTo(0, 0);
   }
   window.addEventListener("hashchange", rota); rota();
