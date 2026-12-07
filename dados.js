@@ -2,7 +2,7 @@
 // O post mais novo vai em primeiro.
 window.PERFIS = {
   li: {
-    nome: "Achadinhos da Li",
+    nome: "Achadinhos da Beli",
     frase: "Toque na capa do post que você viu ✨",
     posts: [
       { id: "cozinha", titulo: "cozinha uma graça", capa: "capa.jpg", itens: [
