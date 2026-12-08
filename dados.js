@@ -5,6 +5,15 @@ window.PERFIS = {
     nome: "Achadinhos da Beli",
     frase: "Toque na capa do post que você viu ✨",
     posts: [
+      { id: "aprendeu-a-comprar", titulo: "aprendeu a comprar na shopee", capa: "ccapa.jpg", itens: [
+        ["Garrafa vaquinha","AFU-NML-DAL","https://s.shopee.com.br/1qeCHtIDc2","c1.jpg"],
+        ["Kit 4 tigelas douradas","BAX-DLD-GVD","https://s.shopee.com.br/8pnwcJgxWx","c2.jpg"],
+        ["Bowl de abacaxi","BBY-BVL-AHV","https://s.shopee.com.br/8VB6CO6YJU","c3.jpg"],
+        ["Colheres de café e chá","AAD-HSW-MQM","https://s.shopee.com.br/50bE3VgYYE","c4.jpg"],
+        ["Cozedor de ovos","AGF-UEC-RBU","https://s.shopee.com.br/9KkDCFGono","c5.jpg"],
+        ["Fruteira banana","BYZ-KSG-FKR","https://s.shopee.com.br/LpOUMliaA","c6.jpg"],
+        ["Kit de pratos para pizza","AAD-HSU-WNR","https://s.shopee.com.br/BVxsrk6Qy","c7.jpg"]
+      ]},
       { id: "ano-novo-shein", loja: "Shein", titulo: "looks de ano novo da Shein", capa: "scapa.jpg", itens: [
         ["Blusa de pérolas (cropped)","2G93G8E","https://onelink.shein.com/63/6ahmpmjz09rd?ismg_ol=LF31hpjFP5c_01_KOC-C","s1a.jpg"],
         ["Saia drapeada","NCSTF3C","https://onelink.shein.com/63/6ahmr7rujvjg?ismg_ol=1vYVcbAhvNp_01_KOC-C","s1b.jpg"],
